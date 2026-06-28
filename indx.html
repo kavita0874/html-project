@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form tags</title>
+</head>
+<body>
+    
+    <form action="welcome.php" method="post">
+        <h1>html form </h1>
+ <label for="fname">First name:</label><br>
+    <input type = "text" id="fname" name="fname" placeholder="enter your first name"><br>
+    <label for="lname">last name:</label><br>
+    <input type = "text" id="lname" name="lname" placeholder="enter your last name"><br><br>
+    <label for="email">email:</label><br>
+    <input type="email" id="email"name="email" placeholder="email"><br>
+    
+    <h2>select gender</h2>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">male</lable>
+    <input type="radio" id="female" name="gender" value="female">
+    <lable for="female">female</lable><br>
+    <h2>select your hobbies </h2>
+      <input type="checkbox" id="reading" name="hobby" value="reading">
+      <label for="reading">reading</label><br>
+      <input type="checkbox" id="music" name="hobby" value="music">
+      <label for="music">music</label><br>
+      <input type="checkbox" id="dance" name="hobby" value="dance">
+      <label for="dance">dance</label><br><br>
+      <label for="city">choose city:</label>
+<select id="city" name="city">
+  <option value="jaipur">jaipur</option>
+  <option value="kota">kota</option>
+  <option value="agra">agra</option>
+  <option value="bundi">bundi</option>
+</select><br><br>
+<label for="pin">PIN:</label><br>
+  <input type="text" id="pin" name="pin"  size="4"><br><br>
+  <label for="files">Select files:</label>
+  <input type="file" id="files" name="files" multiple><br><br>
+  <label for="address">address:</labelfor><br>
+  <textarea id="address" name="address" rows="5" cols="30"></textarea><br><br> 
+  <label for="message">Message:</label><br>
+
+<textarea id="message" name="message" rows="5" cols="40" placeholder="enter a message">
+</textarea>     
+<label for="country">Country:</label>
+<input type="text" id="country"  name="country" value="India" readonly>
+     <input type="submit" value="submit">
+   
+    
+</form>
+    
+</body>
+</html>
